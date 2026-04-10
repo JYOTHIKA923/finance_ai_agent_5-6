@@ -178,11 +178,6 @@ streamlit run app.py
 *  Advanced ML-based expense prediction
 *  Improve OCR accuracy using deep learning
 
----
-
-##  Author
-
-**Trisha Gowda**
 
 ---
 
